@@ -1,4 +1,7 @@
-#Welcome to the blog wiki!
+# Welcome to the blog wiki!
+
+- hi
+- hello
 
 ```sequence {theme="hand"}
 Andrew->China: Says Hello
